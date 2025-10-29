@@ -1,19 +1,30 @@
-# 🎈 Blank app template
+# 75 дней сложных дней
 
-A simple Streamlit app template for you to modify!
+Одностраничное приложение на React для отслеживания прогресса в программе «75 сложных дней».
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Возможности
 
-### How to run it on your own machine
+- 75 уникальных заданий с циклами фокусов и интенсивностей
+- Контрольная панель прогресса с серией, балансом фокусов и уровнем энергии
+- Поддержка заметок и рефлексии по каждому дню
+- Доска инсайтов с последними победами
+- Сохранение состояния в `localStorage`
 
-1. Install the requirements
+## Быстрый старт
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+```bash
+npm install
+npm run dev
+```
 
-2. Run the app
+После запуска приложение будет доступно по адресу [http://localhost:5173](http://localhost:5173).
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+## Структура
+
+- `src/data/days.js` — генератор данных для всех 75 дней
+- `src/components` — UI-компоненты (карточки дней, легенда фокусов, сводка прогресса и др.)
+- `src/hooks/usePersistentState.js` — хук для хранения состояния в `localStorage`
+
+## Лицензия
+
+Проект распространяется по лицензии MIT. См. файл [LICENSE](LICENSE).
